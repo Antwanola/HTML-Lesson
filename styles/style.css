@@ -1,0 +1,12 @@
+h1 {
+    background: #000;
+    margin: 30px;
+    color: blue;
+    padding: 100px;
+    border-radius: 20px;
+}
+
+body {
+    background: pink;
+    margin: 50px;
+}
